@@ -1,0 +1,19 @@
+{
+  "name": "kyro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Black minimal Ottaplay cloud gaming launcher",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup:tor": "bash setup-tor.sh"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "playwright-core": "1.49.0",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
