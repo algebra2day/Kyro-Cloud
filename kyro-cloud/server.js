@@ -21,8 +21,11 @@ const TOR_CONTROL_PORT = Number(process.env.OTTA_TOR_CONTROL_PORT || 9051);
 const TOR_COOKIE_FILE = process.env.OTTA_TOR_COOKIE || '/var/lib/tor/otta_control_auth_cookie';
 const TOR_NEWNYM_GAP_MS = 11000;
 
+// becareful on what you change
+
 const MAX_SESSION_SECONDS = 20 * 60;
-const MAX_CONCURRENT_SESSIONS = 6;
+// change how many sessions at once can happen
+const MAX_CONCURRENT_SESSIONS = 20;
 const MAX_ACCOUNT_CREATIONS = 2;
 const ACCOUNT_TIMEOUT_MS = 260000;
 const ACCOUNT_ATTEMPTS = 4;
